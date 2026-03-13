@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
+import 'bootstrap/dist/css/bootstrap.min.css'
 
 function Profile() {
   const [data, setData] = useState(null);
@@ -18,7 +19,7 @@ function Profile() {
 
   return (
     <div style={{ padding: "20px" }}>
-      <button onClick={() => navigate("/")}>Back</button>
+      <button onClick={() => navigate("/")} className="fs-5">Back</button>
 
       {data && (
         <div
